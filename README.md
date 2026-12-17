@@ -10,9 +10,6 @@ Part of the [Orbit framework](https://github.com/galaxy-orbit/packages) — a Ne
 ```bash
 bun add @galaxy-stack/orbit-websockets
 ```
-
-# @galaxy-stack/orbit-websockets
-
 ## Mô tả
 Module WebSocket Gateway cho Orbit với decorators theo phong cách NestJS.
 
