@@ -1,6 +1,6 @@
 {
   "name": "@galaxy-stack/orbit-websockets",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "WebSocket gateway for Orbit framework",
   "type": "module",
   "main": "./dist/index.js",
@@ -20,7 +20,7 @@
     "changeset": "changeset"
   },
   "dependencies": {
-    "@galaxy-stack/orbit-core": "^0.4.0"
+    "@galaxy-stack/orbit-core": "^0.5.0"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
